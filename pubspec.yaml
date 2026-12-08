@@ -1,0 +1,30 @@
+name: ios_theme_launcher
+description: Custom iOS style launcher and system overlay theme.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  installed_apps: ^1.5.0
+  shared_preferences: ^2.3.2
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  permission_handler: ^11.3.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config/default_theme.json
+    - assets/icons/ios_icon_pack/
+    - assets/sounds/

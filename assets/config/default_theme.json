@@ -1,0 +1,19 @@
+{
+  "themeName": "iOS 27 Glass Edition",
+  "iconSize": 60.0,
+  "iconCornerRadius": 14.5,
+  "gridColumns": 4,
+  "gridRows": 6,
+  "showIconLabels": true,
+  "dockBlurRadius": 28.0,
+  "dockOpacity": 0.24,
+  "controlCenterBlur": 35.0,
+  "springStiffness": 380.0,
+  "springDamping": 26.0,
+  "wallpaperGradientStart": "0xFF1A2A6C",
+  "wallpaperGradientMid": "0xFFB21F1F",
+  "wallpaperGradientEnd": "0xFFFDBB2D",
+  "customWallpaperPath": "",
+  "useDarkGlass": true,
+  "showDynamicIsland": true
+}
